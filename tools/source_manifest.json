@@ -1,0 +1,337 @@
+{
+  "sources": [
+    {
+      "url": "https://github.com/chazlander/TrueshotLodge",
+      "commit": "8ca00b18cde7d8f7fab9b40bfc25b6ec7f1640b8",
+      "files": {
+        "data/NPCs.lua": "bd4e7188059d5776eb4f1f3d8b9002b76bd6c9bedea38f97ba9ea27251adb259",
+        "data/Abilities.lua": "9773df857b242c7acd08311c811d33d84f940591078e31c9c79da3bf45a6947c"
+      }
+    },
+    {
+      "url": "https://github.com/Jazzman1976/Forever-Hunter-Pets",
+      "commit": "cab14793ffa660367e0ecd1d00409f1ff063ca0b",
+      "files": {
+        "tools/data.json": "8f259370f9e43a187c01f79e622f61d2276f5ff26f38cff7b8bac49e33eb32ba"
+      }
+    }
+  ],
+  "checked": "2026-11-18",
+  "reviewedOverrides": {
+    "sha256": "10d12d230bc67003c22730737240f5e9d5e98950a10d42acb03be1597f9bc11e",
+    "records": [
+      {
+        "npc": 250873,
+        "name": "Juvenile Vuldren",
+        "addSkills": [
+          17253
+        ],
+        "checked": "2026-11-17",
+        "evidence": "Both Forever pages list Bite Rank 1 as known when tamed, rather than merely available to its family. The upstream addon snapshot has no skill list for this NPC.",
+        "sources": [
+          "https://www.wow-petopia.com/forever/abilities.php#bite",
+          "https://www.wowhead.com/forever/hunter-pets"
+        ]
+      },
+      {
+        "npc": 248299,
+        "name": "Elmpaw",
+        "addSkills": [
+          16828
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=248299/elmpaw"
+        ]
+      },
+      {
+        "npc": 4250,
+        "name": "Galak Packhound",
+        "addSkills": [
+          1265039
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=4250/galak-packhound"
+        ],
+        "speed": 1.5
+      },
+      {
+        "npc": 259267,
+        "name": "Plains Coyote",
+        "addSkills": [
+          17258
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=259267/plains-coyote"
+        ]
+      },
+      {
+        "npc": 255901,
+        "name": "Sand Crawler",
+        "addSkills": [
+          1264739
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=255901/sand-crawler"
+        ]
+      },
+      {
+        "npc": 263343,
+        "name": "Low Plains Buzzard",
+        "addSkills": [
+          16831
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=263343/low-plains-buzzard"
+        ]
+      },
+      {
+        "npc": 263348,
+        "name": "Roving Tallstrider",
+        "addSkills": [
+          1755,
+          1265902
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=263348/roving-tallstrider"
+        ]
+      },
+      {
+        "npc": 258522,
+        "name": "Sootfur",
+        "addSkills": [
+          17258
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=258522/sootfur"
+        ]
+      },
+      {
+        "npc": 259269,
+        "name": "High Plains Buzzard",
+        "addSkills": [
+          16831
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=259269/high-plains-buzzard"
+        ]
+      },
+      {
+        "npc": 259055,
+        "name": "Wildplains Huntress",
+        "addSkills": [
+          1755
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=259055/wildplains-huntress"
+        ],
+        "speed": 1.3
+      },
+      {
+        "npc": 259054,
+        "name": "Wildplains Patriarch",
+        "addSkills": [
+          1755
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=259054/wildplains-patriarch"
+        ],
+        "speed": 1.3
+      },
+      {
+        "npc": 268831,
+        "name": "Plains Prowler",
+        "addSkills": [
+          17258
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=268831/plains-prowler"
+        ]
+      },
+      {
+        "npc": 256807,
+        "name": "Shore Crawler",
+        "addSkills": [
+          1264741
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=256807/shore-crawler"
+        ]
+      },
+      {
+        "npc": 244525,
+        "name": "Hyjal Bear",
+        "addSkills": [
+          1264501
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=244525/hyjal-bear"
+        ]
+      },
+      {
+        "npc": 249474,
+        "name": "Rustleaf Fox",
+        "addSkills": [
+          1310612
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=249474/rustleaf-fox"
+        ]
+      },
+      {
+        "npc": 263935,
+        "name": "Old Rusthowl",
+        "addSkills": [
+          17261,
+          24597
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=263935/old-rusthowl"
+        ],
+        "speed": 1.3
+      },
+      {
+        "npc": 249493,
+        "name": "Nightsaber Guardian",
+        "addSkills": [
+          23109,
+          24452
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=249493/nightsaber-guardian"
+        ],
+        "speed": 1.5
+      },
+      {
+        "npc": 268231,
+        "name": "Ta'shkal",
+        "addSkills": [
+          16697,
+          24453
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=268231/tashkal"
+        ],
+        "speed": 1.0
+      },
+      {
+        "npc": 272392,
+        "name": "Giant Moonstrider",
+        "addSkills": [
+          17261,
+          1265904
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=272392/giant-moonstrider"
+        ]
+      },
+      {
+        "npc": 251199,
+        "name": "Head Scratcher",
+        "addSkills": [
+          1264502
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=251199/head-scratcher"
+        ]
+      },
+      {
+        "npc": 272401,
+        "name": "Vale Screamer",
+        "addSkills": [
+          25012,
+          23148
+        ],
+        "tamed": true,
+        "checked": "2026-11-18",
+        "evidence": "Read directly in the live Forever Hunter Pets catalog under Known when tamed. Speed, when present, comes from its listed Faster Attack trait. Family Can learn entries were excluded.",
+        "sources": [
+          "https://www.wowhead.com/forever/hunter-pets",
+          "https://www.wowhead.com/forever/npc=272401/vale-screamer"
+        ]
+      }
+    ]
+  },
+  "counts": {
+    "beasts": 813,
+    "spells": 106,
+    "withSkills": 402,
+    "withTamedSpeed": 344,
+    "confirmedTames": 377
+  }
+}
