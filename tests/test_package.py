@@ -1,51 +1,95 @@
-"""Verify release ZIP contents and version validation in an isolated folder."""
-from pathlib import Path
+"""Test the release ZIP from the checkout and exercise package validation."""
+
 import hashlib
-import importlib.util
+from pathlib import Path
 import re
-import shutil
-import tempfile
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
 import unittest
 from zipfile import ZipFile
 
+
 ROOT = Path(__file__).resolve().parents[1]
-spec = importlib.util.spec_from_file_location('package', ROOT / 'tools/package.py')
-module = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(module)
+ADDON_NAME = "HunterLens"
+SOURCE_DIR = "HunterLens"
+EXPECTED = {'Core.lua',
+ 'Data.lua',
+ 'ForeverHunterPets-LICENSE.txt',
+ 'HunterLens.toc',
+ 'LICENSE',
+ 'Learned.lua',
+ 'Observe.lua',
+ 'README.md',
+ 'SOURCES.md',
+ 'TrueshotLodge-LICENSE.txt',
+ 'source_manifest.json'}
+
+sys.path.insert(0, str(ROOT / "tools"))
+from package import build
 
 
 class PackageTests(unittest.TestCase):
-    def setUp(self):
-        self.temp = tempfile.TemporaryDirectory()
-        self.root = Path(self.temp.name)
-        shutil.copytree(ROOT / 'HunterLens', self.root / 'HunterLens')
-        (self.root / 'tools').mkdir()
-        shutil.copy(ROOT / 'tools/source_manifest.json', self.root / 'tools/source_manifest.json')
-        module.ROOT, module.ADDON, module.DIST = self.root, self.root / 'HunterLens', self.root / 'dist'
-        self.version = re.search(r'^## Version:\s*(.+)$', (module.ADDON / 'HunterLens.toc').read_text(), re.M)[1].strip()
+    def test_installable_assets(self):
+        toc = ROOT / SOURCE_DIR / f"{ADDON_NAME}.toc"
+        version = re.search(r"^## Version:\s*(\S+)", toc.read_text(encoding="utf-8-sig"), re.M)[1]
+        with TemporaryDirectory() as temp:
+            output = Path(temp) / "out"
+            command = [sys.executable, str(ROOT / "tools/package.py"), "--output-dir", str(output)]
+            invalid = subprocess.run(command + ["--tag", "invalid"], capture_output=True, text=True)
+            self.assertNotEqual(invalid.returncode, 0)
+            self.assertIn("must match TOC version", invalid.stderr)
+            self.assertFalse(output.exists())
 
-    def tearDown(self):
-        self.temp.cleanup()
+            subprocess.run(command + ["--tag", f"v{version}"], check=True, capture_output=True, text=True)
+            versioned = output / f"{ADDON_NAME}-{version}.zip"
+            stable = output / f"{ADDON_NAME}.zip"
+            expected = {f"{ADDON_NAME}/{name}" for name in EXPECTED}
+            self.assertEqual(versioned.read_bytes(), stable.read_bytes())
+            with ZipFile(stable) as archive:
+                self.assertIsNone(archive.testzip())
+                self.assertEqual(set(archive.namelist()), expected)
+                for entry in expected:
+                    source = ROOT / SOURCE_DIR / entry.split("/", 1)[1]
+                    if source.name == "source_manifest.json":
+                        source = ROOT / "tools/source_manifest.json"
+                    self.assertEqual(archive.read(entry), source.read_bytes())
+            reported = (output / "SHA256SUMS.txt").read_text().splitlines()
+            self.assertEqual(
+                reported,
+                [f"{hashlib.sha256(path.read_bytes()).hexdigest()}  {path.name}" for path in (versioned, stable)],
+            )
 
-    def test_installable_zip_contains_toc_sources_and_license_notices(self):
-        module.package('v' + self.version)
-        with ZipFile(module.DIST / 'HunterLens.zip') as archive:
-            toc = archive.read('HunterLens/HunterLens.toc').decode()
-            for file in toc.splitlines():
-                file = file.strip()
-                if file and not file.startswith('#'):
-                    self.assertEqual(archive.read('HunterLens/' + file), (module.ADDON / file).read_bytes())
-            self.assertIn('HunterLens/LICENSE', archive.namelist())
-            self.assertIn('HunterLens/TrueshotLodge-LICENSE.txt', archive.namelist())
-            self.assertIn('HunterLens/ForeverHunterPets-LICENSE.txt', archive.namelist())
-            self.assertFalse(any('/tests/' in p or '/.tools/' in p for p in archive.namelist()))
-        for line in (module.DIST / 'SHA256SUMS.txt').read_text().splitlines():
-            digest, filename = line.split('  ', 1)
-            self.assertEqual(digest, hashlib.sha256((module.DIST / filename).read_bytes()).hexdigest())
+    def test_local_xml_dependencies_and_missing_file(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            source = root / "AddonSource"
+            ui = source / "UI"
+            ui.mkdir(parents=True)
+            (source / "Example.toc").write_text("## Version: 1.0.0\nUI\\Panel.xml\n")
+            (ui / "Panel.xml").write_text(
+                '<Ui xmlns="http://www.blizzard.com/wow/ui/">'
+                '<Include file="Child.xml"/>'
+                '<Script file="Interface/AddOns/Example/Core.lua"/>'
+                '</Ui>'
+            )
+            (ui / "Child.xml").write_text('<Ui><Script file="../Core.lua"/></Ui>')
+            (source / "DeveloperNotes.md").write_text("Excluded")
+            (root / "LICENSE").write_text("Example license")
+            (source / "Core.lua").write_text("local addonName = ...")
+            output = root / "out"
+            _, stable, _ = build(root, "Example", "AddonSource", {"LICENSE": "LICENSE"}, output_dir=output)
+            with ZipFile(stable) as archive:
+                self.assertEqual(set(archive.namelist()), {
+                    "Example/Example.toc", "Example/UI/Panel.xml", "Example/UI/Child.xml",
+                    "Example/Core.lua", "Example/LICENSE",
+                })
+            previous = stable.read_bytes()
+            (source / "Core.lua").unlink()
+            with self.assertRaisesRegex(ValueError, "Core.lua"):
+                build(root, "Example", "AddonSource", {"LICENSE": "LICENSE"}, output_dir=output)
+            self.assertEqual(stable.read_bytes(), previous)
 
-    def test_mismatched_tag_is_rejected_before_packaging(self):
-        with self.assertRaises(ValueError): module.package('v999.0.0')
-        self.assertFalse(module.DIST.exists())
 
-
-if __name__ == '__main__': unittest.main()
+if __name__ == "__main__":
+    unittest.main()
