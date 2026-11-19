@@ -1,4 +1,6 @@
-# HunterLens 0.1.8
+# HunterLens 0.1.9
+
+This update verifies the install ZIP and its checksums and includes the pet data source manifest and license notices.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 

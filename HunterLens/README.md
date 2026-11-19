@@ -1,4 +1,4 @@
-# HunterLens 0.1.8
+# HunterLens 0.1.9
 
 0.1.8 adds a small green **(learned)** tag next to teaching skill ranks your
 hunter has learned. This works in both compact and expanded tooltips.
