@@ -1,4 +1,4 @@
-# HunterLens 0.1.9
+# HunterLens 0.1.10
 
 0.1.8 adds a small green **(learned)** tag next to teaching skill ranks your
 hunter has learned. This works in both compact and expanded tooltips.
@@ -117,9 +117,9 @@ saved account-wide in `HunterLensDB`; replacing the addon folder preserves them.
 
 ## Coverage and limitations
 
-Sources checked **November 18, 2026**, using upstream revisions dated November 15
-and a Forever Hunter Pets observation export dated November 14. The bundled
-snapshot covers **813 catalogue creatures**, **402 with skill lists**,
+The bundled snapshot uses the **November 22, 2026** Forever Hunter Pets export
+and the **November 15, 2026** TrueshotLodge revision. It covers **813 catalogue
+creatures**, **402 with skill lists**,
 **344 with recorded tamed speeds or speed traits**, and **377 with a recorded
 successful tame**. Version 0.1.1 adds Juvenile Vuldren's Bite Rank 1, cross-checked
 on the Forever pages of Petopia and Wowhead. This is community observation data, not a complete or

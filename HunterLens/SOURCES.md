@@ -1,8 +1,10 @@
 # Data provenance
 
-Last reviewed: **2026-11-18**. The source data files still match the revisions
-below. Forever Hunter Pets has newer runtime code at
-`3cdb5498ddc97f970221980ee5fa21b137488762`; its shipped pet data is unchanged.
+Bundled snapshot: **2026-11-22**. Forever Hunter Pets reports failed tames for
+NPCs 256108 and 256518 on map 2521. Both exclusions are scoped to that map.
+The creature catalogue, spells, teaching records and speed data match the
+November 20 snapshot. Source file hashes are in `tools/source_manifest.json`.
+
 All 29 pages of Wowhead's live JavaScript Hunter Pets tool were read, giving
 685 distinct NPC IDs; all 685 already exist in this addon's broader catalogue.
 The ID baseline is retained in `tools/wowhead_catalog_ids.txt` for future diffs.
@@ -61,8 +63,8 @@ The snapshot is generated from two open-source Forever-specific projects:
    reports, and speeds specifically marked `speed_tamed`. A catalogue entry
    alone is not treated as a confirmed tame.
 2. [Forever Hunter Pets](https://github.com/Jazzman1976/Forever-Hunter-Pets),
-   revision `cab14793ffa660367e0ecd1d00409f1ff063ca0b` (2026-11-15).
-   Input: `tools/data.json`, generated 2026-11-14. MIT license, Copyright
+   revision `b7e9dd0619db88384b70a31865c47f406ab58061` (2026-11-22).
+   Input: `tools/data.json`, refreshed 2026-11-22. MIT license, Copyright
    (c) 2026 Elmar Höfinghoff. This supplies explicit teaching confidence,
    additional recorded skill ranks, innate speed traits when no recorded tamed
    speed exists in the first source, and map-scoped exclusions.

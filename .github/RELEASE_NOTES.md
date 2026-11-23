@@ -1,6 +1,6 @@
-# HunterLens 0.1.9
+# HunterLens 0.1.10
 
-This update verifies the install ZIP and its checksums and includes the pet data source manifest and license notices.
+Refreshed the Forever Hunter Pets snapshot with updated teaching records and two map-scoped reports of failed tames.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 

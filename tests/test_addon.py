@@ -1,4 +1,5 @@
 """Behavior tests running the shipped addon in Lua 5.1, without a WoW client."""
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -125,6 +126,16 @@ class AddonTests(unittest.TestCase):
     def test_saved_options_sources_and_legacy_hook(self):
         self.lua.execute("ns.db.details=false;ns.Command('details');hover();assert(text():find('NPC: 118'));ns.Command('sources');assert(chat[#chat]:find('TrueshotLodge'));clear();ns.hooked=nil;TooltipDataProcessor=nil;fire('PLAYER_LOGIN');assert(GameTooltip.scripts.OnTooltipSetUnit);GameTooltip.scripts.OnTooltipSetUnit(GameTooltip);assert(#GameTooltip.lines>0)")
 
+    def test_new_taming_exclusions_are_scoped_to_map_2521(self):
+        self.lua.execute('''
+            for _, npc in ipairs({256108, 256518}) do
+                id=npc; map=2521; clear(); hover()
+                assert(text():find('No %(reported%)'))
+                map=1429; clear(); hover()
+                assert(not text():find('No %(reported%)'))
+            end
+        ''')
+
     def test_snapshot_integrity(self):
         self.lua.execute('''
           local n=0
@@ -141,7 +152,9 @@ class AddonTests(unittest.TestCase):
         ''')
 
     def test_reviewed_juvenile_vuldren_teacher(self):
-        self.lua.execute("id=250873;creatureLevel=1;hover();assert(text():find('Bite %(Rank 1%)'));assert(not text():find('Unknown %- no verified list'));assert(ns.Data.date=='2026-11-18');assert(not ns.lastError)")
+        self.lua.execute("id=250873;creatureLevel=1;hover();assert(text():find('Bite %(Rank 1%)'));assert(not text():find('Unknown %- no verified list'));assert(not ns.lastError)")
+        manifest = json.loads((ROOT / "tools/source_manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(self.lua.eval("ns.Data.date"), manifest["checked"])
 
     def test_compact_missing_data_matches_screenshot_case(self):
         self.lua.execute("ns.db.details=false;id=999998;ns.Data.beasts[id]={skills={}};speed=2;hover();assert(#GameTooltip.lines==2);assert(text():find('Wolf | Taming unconfirmed',1,true));assert(text():find('2.00 sec %(wild%)'));assert(not text():find('HunterLens'));assert(not text():find('Unknown'));assert(not ns.lastError)")
