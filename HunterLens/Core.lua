@@ -164,7 +164,7 @@ function ns.Lines(unit, data, tooltip)
             if spell and (not level or level < 1 or not spell.level or level >= spell.level) then
                 local label = spellName(skill.id, spell.name) .. (spell.rank and ' (Rank ' .. spell.rank .. ')' or '')
                 if ns.IsLearned and ns.IsLearned(skill.id) then label = label .. ' |cff80c080(learned)|r' end
-                lines[#lines + 1] = {count == 0 and 'Skills from taming' or '', label ..
+                lines[#lines + 1] = {count == 0 and 'Skills from taming' or ' ', label ..
                     (skill.confidence == 2 and ' - unconfirmed' or ''), skill.confidence == 2 and 'muted' or nil}
                 count = count + 1
             end
@@ -207,7 +207,9 @@ function ns.Lines(unit, data, tooltip)
                 end
             end
         end
-        if #skills > 0 then compact[#compact + 1] = {'Teaches', table.concat(skills, ', ')} end
+        for i, skill in ipairs(skills) do
+            compact[#compact + 1] = {i == 1 and 'Teaches' or ' ', skill}
+        end
         lines = compact
     end
     return lines, guid
@@ -278,7 +280,9 @@ frame:SetScript('OnEvent', function(self, event, name)
         SlashCmdList.HUNTERLENS = ns.Command
     elseif event == 'PLAYER_LOGIN' and not ns.hooked then
         ns.hooked = true
-        GameTooltip:HookScript('OnTooltipCleared', function() ns.lastGUID, ns.lastCount = nil, nil end)
+        GameTooltip:HookScript('OnTooltipCleared', function()
+            ns.lastGUID, ns.lastCount = nil, nil
+        end)
         if TooltipDataProcessor and TooltipDataProcessor.AddTooltipPostCall and Enum and Enum.TooltipDataType then
             TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Unit, postCall)
         else
