@@ -1,4 +1,24 @@
-# HunterLens 0.1.10
+# HunterLens 0.1.16
+
+0.1.16 restores the original separate-row alignment from 0.1.11: each skill
+is right-aligned using the game's native tooltip columns, with Teaches shown
+once and learned tags retained. Custom frames and alignment updates are removed.
+
+0.1.15 removes the repeated text repositioning that caused bouncing. Teaching
+skills use a tooltip-inserted frame with its own left-aligned text and reserved
+height. Native tooltip text fields are no longer moved or reformatted.
+
+0.1.14 anchors every skill name to the same column reference, including the
+first skill, and preserves that alignment when the native tooltip refreshes.
+
+0.1.13 fixes the overlapping skill text introduced in 0.1.12. Skills use
+separate native tooltip rows, with their names anchored to a common left edge.
+
+0.1.12 aligns teaching skill names along a shared left edge, instead of
+aligning their endings. Each skill remains on its own line with its learned tag.
+
+0.1.11 displays each teaching skill on its own aligned row, with the label
+only on the first row. Learned tags remain beside their corresponding skills.
 
 0.1.8 adds a small green **(learned)** tag next to teaching skill ranks your
 hunter has learned. This works in both compact and expanded tooltips.
@@ -48,7 +68,7 @@ the new addon. For later file updates, `/reload` is sufficient.
 ## Tooltip information
 
 The default view is compact: family and tameability share one line, followed
-by one attack-speed row and a comma-separated list of known teaching skills.
+by one attack-speed row and individually aligned rows of known teaching skills.
 It omits the addon heading, empty rows, missing-skill and missing-speed messages,
 and routine taming reminders. Wild speed is labelled **wild** when no tamed
 speed is known. Unconfirmed information remains explicitly labelled.

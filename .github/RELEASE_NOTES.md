@@ -1,6 +1,8 @@
-# HunterLens 0.1.10
+# HunterLens 0.1.16
 
-Refreshed the Forever Hunter Pets snapshot with updated teaching records and two map-scoped reports of failed tames.
+Restores the original separate-row skill layout from 0.1.11. Each skill uses
+the native right-aligned tooltip column, with Teaches shown once and learned
+tags retained. Removes custom skill frames and alignment updates.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 

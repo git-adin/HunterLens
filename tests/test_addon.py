@@ -244,4 +244,5 @@ class AddonTests(unittest.TestCase):
         self.lua.execute("ERR_LEARN_ABILITY_S='Erlernt: %s.';fire('CHAT_MSG_SYSTEM','Erlernt: |Hspell:999991|h[Localized Bite (Rang 2)]|h.');assert(ns.IsLearned(17255));assert(not ns.IsLearned(17256));petBook={17256};fire('CHAT_MSG_SYSTEM','Erlernt: |Hspell:999992|h[Bite]|h.');assert(ns.IsLearned(17256));assert(not ns.lastError)")
 
 
+
 if __name__ == '__main__': unittest.main()
