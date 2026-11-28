@@ -1,9 +1,10 @@
 # Data provenance
 
-Bundled snapshot: **2026-11-22**. Forever Hunter Pets reports failed tames for
-NPCs 256108 and 256518 on map 2521. Both exclusions are scoped to that map.
-The creature catalogue, spells, teaching records and speed data match the
-November 20 snapshot. Source file hashes are in `tools/source_manifest.json`.
+Bundled snapshot: **2026-11-27**. TrueshotLodge 1.60.1.47 adds one creature
+and moves seven out of its tameable catalogue. HunterLens follows that catalogue,
+including the revised tame confirmations, speed and skill records. The unchanged
+Forever Hunter Pets source still provides map-scoped reports for NPCs 256108
+and 256518 on map 2521. Source file hashes are in `tools/source_manifest.json`.
 
 All 29 pages of Wowhead's live JavaScript Hunter Pets tool were read, giving
 685 distinct NPC IDs; all 685 already exist in this addon's broader catalogue.
@@ -56,7 +57,7 @@ ported. Full review notes: `UpdateAudit-2026-11-18.md` in the development folder
 The snapshot is generated from two open-source Forever-specific projects:
 
 1. [TrueshotLodge](https://github.com/chazlander/TrueshotLodge), revision
-   `8ca00b18cde7d8f7fab9b40bfc25b6ec7f1640b8` (2026-11-15).
+   `f3ac3b638d292695b1e59e32979804d0b91fd261` (2026-11-24).
    Inputs: `data/NPCs.lua` and `data/Abilities.lua`. MIT license, Copyright
    (c) 2026 chazlander. This supplies the broad creature catalogue, English
    ability names, skill ranks, teaching NPC associations, explicit untameability

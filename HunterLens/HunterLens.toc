@@ -2,7 +2,7 @@
 ## Title: HunterLens
 ## Notes: Forever beast tooltips: tameability, attack speeds and pet skill ranks.
 ## Author: git-adin
-## Version: 0.1.16
+## Version: 0.1.17
 ## SavedVariables: HunterLensDB
 ## SavedVariablesPerCharacter: HunterLensCharDB
 ## X-License: GPL-3.0-or-later

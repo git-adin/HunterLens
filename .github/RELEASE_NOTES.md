@@ -1,6 +1,9 @@
-# HunterLens 0.1.16
+# HunterLens 0.1.17
 
-Restores the original separate-row skill layout from 0.1.11. Each skill uses
+Updates the bundled TrueshotLodge data to 1.60.1.47. The snapshot includes
+455 recorded tames, 415 creatures with skills and 382 with speed data.
+
+Version 0.1.16 restored the original separate-row skill layout from 0.1.11. Each skill uses
 the native right-aligned tooltip column, with Teaches shown once and learned
 tags retained. Removes custom skill frames and alignment updates.
 
