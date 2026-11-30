@@ -212,11 +212,12 @@ class AddonTests(unittest.TestCase):
     def test_old_conflicting_lore_requires_new_observation(self):
         self.lua.execute("id=263307;ns.db.beastLore={[id]={[map]={[37]={tameable=false},[38]={tameable=true}}}};hover();assert(text():find('Unknown %- use Beast Lore'));clear();hover({guid=UnitGUID(),lines={{leftText='Cannot Be Tamed'}}});clear();creatureLevel=39;hover();assert(text():find('No %(saved Beast Lore%)'));assert(not ns.lastError)")
 
-    def test_current_wowhead_catalog_has_no_missing_npc_ids(self):
+    def test_reviewed_wowhead_catalog_excludes_confirmed_removals(self):
         ids = [int(line) for line in (ROOT / 'tools/wowhead_catalog_ids.txt').read_text().splitlines()]
         self.assertEqual(len(ids), 685)
         self.assertEqual(len(set(ids)), 685)
-        self.assertTrue(set(ids).issubset(set(self.ns.Data.beasts.keys())))
+        # The archived catalog predates the removal of Broodmother Valraxx.
+        self.assertEqual(set(ids) - set(self.ns.Data.beasts.keys()), {264082})
 
     def test_wildplains_patriarch_reviewed_skills_and_speed(self):
         self.lua.execute("ns.db.details=false;id=259054;creatureLevel=39;hover();assert(text():find('Tameable'));assert(text():find('1.30 sec %(tamed%)'));assert(text():find('Cower 4',1,true));assert(not ns.lastError)")
