@@ -1,10 +1,12 @@
 # Data provenance
 
-Bundled snapshot: **2026-11-27**. TrueshotLodge 1.60.1.47 adds one creature
-and moves seven out of its tameable catalogue. HunterLens follows that catalogue,
-including the revised tame confirmations, speed and skill records. The unchanged
-Forever Hunter Pets source still provides map-scoped reports for NPCs 256108
-and 256518 on map 2521. Source file hashes are in `tools/source_manifest.json`.
+Bundled snapshot: **2026-11-29**. The packaged manifest pins TrueshotLodge
+1.60.1.48 and Forever Hunter Pets at d2e658e, including its riding-mount
+classification corrections. Existing independently reviewed observations are
+retained in the override list. The manifest records the exact input hashes. Bloodsnout and Broodmother Valraxx
+are absent from both current source inputs. Petopia corroborates
+[the Valraxx removal](https://forums.wow-petopia.com/viewtopic.php?t=27397&start=40).
+The archived Wowhead ID list is retained as historical evidence.
 
 All 29 pages of Wowhead's live JavaScript Hunter Pets tool were read, giving
 685 distinct NPC IDs; all 685 already exist in this addon's broader catalogue.

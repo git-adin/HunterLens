@@ -1,7 +1,7 @@
-# HunterLens 0.1.17
+# HunterLens 0.1.18
 
-Updates the bundled TrueshotLodge data to 1.60.1.47. The snapshot includes
-455 recorded tames, 415 creatures with skills and 382 with speed data.
+Refreshes TrueshotLodge 1.60.1.48 and Forever Hunter Pets. The combined snapshot
+includes 494 recorded tames, 426 creatures with skills and 409 with speed data.
 
 Version 0.1.16 restored the original separate-row skill layout from 0.1.11. Each skill uses
 the native right-aligned tooltip column, with Teaches shown once and learned
