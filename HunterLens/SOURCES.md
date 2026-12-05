@@ -1,8 +1,10 @@
 # Data provenance
 
-Bundled snapshot: **2026-11-29**. The packaged manifest pins TrueshotLodge
-1.60.1.48 and Forever Hunter Pets at d2e658e, including its riding-mount
-classification corrections. Existing independently reviewed observations are
+Bundled snapshot: **2026-12-05**. The packaged manifest pins TrueshotLodge
+1.60.1.48 and Forever Hunter Pets at 7cb7823, including new teaching observations
+and two map-specific exclusions. The Vuldren Alpha exclusion is a scoped
+upstream report. Wowhead and TrueshotLodge also list tame evidence for this NPC,
+and the tooltip gives current character evidence precedence. Existing independently reviewed observations are
 retained in the override list. The manifest records the exact input hashes. Bloodsnout and Broodmother Valraxx
 are absent from both current source inputs. Petopia corroborates
 [the Valraxx removal](https://forums.wow-petopia.com/viewtopic.php?t=27397&start=40).
