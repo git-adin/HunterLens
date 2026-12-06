@@ -1,8 +1,7 @@
-# HunterLens 0.1.19
+# HunterLens 0.1.20
 
-Refreshes the Forever Hunter Pets observations. The combined snapshot includes
-494 recorded tames, 427 creatures with skills and 409 with speed data. It adds
-two map-specific untameable reports.
+Refreshes teaching observations for 25 creature IDs. The combined snapshot
+includes 494 recorded tames, 428 creatures with skills and 409 with speed data.
 
 Version 0.1.16 restored the original separate-row skill layout from 0.1.11. Each skill uses
 the native right-aligned tooltip column, with Teaches shown once and learned
