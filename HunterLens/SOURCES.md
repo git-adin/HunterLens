@@ -1,8 +1,8 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-05**. The packaged manifest pins TrueshotLodge
-1.60.1.48 and Forever Hunter Pets at 7cb7823, including new teaching observations
-and two map-specific exclusions. The Vuldren Alpha exclusion is a scoped
+Bundled snapshot: **2026-12-06**. The packaged manifest pins TrueshotLodge
+1.60.1.48 and Forever Hunter Pets at 9bcefc9, including revised teaching observations.
+The two scoped exclusions from the prior export are retained. The Vuldren Alpha exclusion is a scoped
 upstream report. Wowhead and TrueshotLodge also list tame evidence for this NPC,
 and the tooltip gives current character evidence precedence. Existing independently reviewed observations are
 retained in the override list. The manifest records the exact input hashes. Bloodsnout and Broodmother Valraxx
