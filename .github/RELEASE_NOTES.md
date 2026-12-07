@@ -1,11 +1,9 @@
-# HunterLens 0.1.20
+# HunterLens 0.1.21
 
-Refreshes teaching observations for 25 creature IDs. The combined snapshot
-includes 494 recorded tames, 428 creatures with skills and 409 with speed data.
-
-Version 0.1.16 restored the original separate-row skill layout from 0.1.11. Each skill uses
-the native right-aligned tooltip column, with Teaches shown once and learned
-tags retained. Removes custom skill frames and alignment updates.
+Refreshes tame, skill and attack speed observations from TrueshotLodge and
+Forever Hunter Pets 1.6.0. The snapshot contains 802 creatures, including
+535 recorded tames, 472 with known skills and 446 with speed data. Blind
+Screecher's disputed Sonic Blast rank remains excluded.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 

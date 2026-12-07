@@ -89,6 +89,8 @@ def build(tsl, fhp, checked):
         if 'speed' in review:
             assert .5 <= review['speed'] <= 5
             b['speed'], b['speedConfidence'] = review['speed'], 1
+        excluded = set(review.get('excludeSkills', []))
+        b['skills'] = [skill for skill in b['skills'] if skill['id'] not in excluded]
         for sid in review.get('addSkills', []):
             assert sid in spells, f'Unknown reviewed spell {sid}'
             if not any(s['id'] == sid for s in b['skills']):

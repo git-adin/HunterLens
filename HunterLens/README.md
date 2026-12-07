@@ -1,4 +1,4 @@
-# HunterLens 0.1.18
+# HunterLens 0.1.21
 
 0.1.16 restores the original separate-row alignment from 0.1.11: each skill
 is right-aligned using the game's native tooltip columns, with Teaches shown
@@ -137,11 +137,9 @@ saved account-wide in `HunterLensDB`; replacing the addon folder preserves them.
 
 ## Coverage and limitations
 
-The bundled snapshot uses the **November 22, 2026** Forever Hunter Pets export
-and the **November 24, 2026** TrueshotLodge revision. It covers **807 catalogue
-creatures**, **415 with skill lists**,
-**382 with recorded tamed speeds or speed traits**, and **455 with a recorded
-successful tame**. Version 0.1.1 adds Juvenile Vuldren's Bite Rank 1, cross-checked
+The December 7, 2026 snapshot covers **802 creatures**, including **472 with
+recorded skills**, **446 with a recorded tamed speed or speed trait**, and
+**535 with a recorded successful tame**. Version 0.1.1 adds Juvenile Vuldren's Bite Rank 1, cross-checked
 on the Forever pages of Petopia and Wowhead. This is community observation data, not a complete or
 Blizzard-verified bestiary. Missing information, changed spawns, and differences
 between levels of the same NPC can still occur. See `SOURCES.md`.

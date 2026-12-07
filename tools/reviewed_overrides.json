@@ -303,5 +303,19 @@
       "https://www.wowhead.com/forever/hunter-pets",
       "https://www.wowhead.com/forever/npc=272401/vale-screamer"
     ]
+  },
+  {
+    "npc": 255174,
+    "name": "Blind Screecher",
+    "addSkills": [],
+    "excludeSkills": [
+      1264481
+    ],
+    "checked": "2026-12-07",
+    "evidence": "TrueshotLodge reports this teacher for Sonic Blast Rank 4, but the recorded NPC level 41-42 is below the rank's required pet level 48. No verified correction to the teacher or level is available.",
+    "sources": [
+      "https://github.com/chazlander/TrueshotLodge/blob/9cf79532d5f294b9b756241cc6b1e98190f82eb6/data/Abilities.lua",
+      "https://github.com/chazlander/TrueshotLodge/blob/9cf79532d5f294b9b756241cc6b1e98190f82eb6/data/NPCs.lua"
+    ]
   }
 ]
