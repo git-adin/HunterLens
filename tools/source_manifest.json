@@ -2,23 +2,23 @@
   "sources": [
     {
       "url": "https://github.com/chazlander/TrueshotLodge",
-      "commit": "3a5fd22f24790a9a819f740045acac4116df5a3b",
+      "commit": "9cf79532d5f294b9b756241cc6b1e98190f82eb6",
       "files": {
-        "data/NPCs.lua": "febcc374a6c2bfc6926fb2f0d437bad0dfbc851d4b324b7bdb4cb56a3c53c7b4",
-        "data/Abilities.lua": "2ccb51a41e3d3c956735ac917ded6bf9916fc152e564b4fd3645344b7a475d63"
+        "data/NPCs.lua": "50d71face4f3196c4d4378199f6cf8b98e545d12c9c0de561be2fa51556cdd1c",
+        "data/Abilities.lua": "53b4352e66237d43b03d3c7a80c1d90bd7b545b95683417972f6d0244e582407"
       }
     },
     {
       "url": "https://github.com/Jazzman1976/Forever-Hunter-Pets",
-      "commit": "9bcefc9b6d5115bce6b77742c10b8b80b1b37659",
+      "commit": "619e7a9dfd0c070603b3831af0321521aa82475c",
       "files": {
-        "tools/data.json": "f4214e87a405acc8cc6e27d08e14fca7a29e4f76933fa3c9ad389648bb5aa2d2"
+        "tools/data.json": "e0a1153b68609166ef42651b970ecafdf2475427bb9455faf455f6dd06f6bd21"
       }
     }
   ],
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "reviewedOverrides": {
-    "sha256": "e719bbc822553b8626b1464421e309592550df340b9657edcccfe40810ec71fd",
+    "sha256": "842004133b0a8bc242c918f2bbb3975c19df5259b00aad65cebfa6e1f8920e61",
     "records": [
       {
         "npc": 250873,
@@ -324,14 +324,28 @@
           "https://www.wowhead.com/forever/hunter-pets",
           "https://www.wowhead.com/forever/npc=272401/vale-screamer"
         ]
+      },
+      {
+        "npc": 255174,
+        "name": "Blind Screecher",
+        "addSkills": [],
+        "excludeSkills": [
+          1264481
+        ],
+        "checked": "2026-12-07",
+        "evidence": "TrueshotLodge reports this teacher for Sonic Blast Rank 4, but the recorded NPC level 41-42 is below the rank's required pet level 48. No verified correction to the teacher or level is available.",
+        "sources": [
+          "https://github.com/chazlander/TrueshotLodge/blob/9cf79532d5f294b9b756241cc6b1e98190f82eb6/data/Abilities.lua",
+          "https://github.com/chazlander/TrueshotLodge/blob/9cf79532d5f294b9b756241cc6b1e98190f82eb6/data/NPCs.lua"
+        ]
       }
     ]
   },
   "counts": {
-    "beasts": 805,
+    "beasts": 802,
     "spells": 106,
-    "withSkills": 428,
-    "withTamedSpeed": 409,
-    "confirmedTames": 494
+    "withSkills": 472,
+    "withTamedSpeed": 446,
+    "confirmedTames": 535
   }
 }

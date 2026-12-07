@@ -1,7 +1,8 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-06**. The packaged manifest pins TrueshotLodge
-1.60.1.48 and Forever Hunter Pets at 9bcefc9, including revised teaching observations.
+Bundled snapshot: **2026-12-07**. The packaged manifest pins the changed
+TrueshotLodge creature and ability tables and the Forever Hunter Pets 1.6.0
+observation export. The Blind Screecher rank mismatch remains excluded by review.
 The two scoped exclusions from the prior export are retained. The Vuldren Alpha exclusion is a scoped
 upstream report. Wowhead and TrueshotLodge also list tame evidence for this NPC,
 and the tooltip gives current character evidence precedence. Existing independently reviewed observations are
@@ -61,15 +62,15 @@ ported. Full review notes: `UpdateAudit-2026-11-18.md` in the development folder
 The snapshot is generated from two open-source Forever-specific projects:
 
 1. [TrueshotLodge](https://github.com/chazlander/TrueshotLodge), revision
-   `f3ac3b638d292695b1e59e32979804d0b91fd261` (2026-11-24).
+   `9cf79532d5f294b9b756241cc6b1e98190f82eb6` (2026-12-07).
    Inputs: `data/NPCs.lua` and `data/Abilities.lua`. MIT license, Copyright
    (c) 2026 chazlander. This supplies the broad creature catalogue, English
    ability names, skill ranks, teaching NPC associations, explicit untameability
    reports, and speeds specifically marked `speed_tamed`. A catalogue entry
    alone is not treated as a confirmed tame.
 2. [Forever Hunter Pets](https://github.com/Jazzman1976/Forever-Hunter-Pets),
-   revision `b7e9dd0619db88384b70a31865c47f406ab58061` (2026-11-22).
-   Input: `tools/data.json`, refreshed 2026-11-22. MIT license, Copyright
+   revision `619e7a9dfd0c070603b3831af0321521aa82475c` (2026-12-07).
+   Input: `tools/data.json`, from the 1.6.0 source update. MIT license, Copyright
    (c) 2026 Elmar Höfinghoff. This supplies explicit teaching confidence,
    additional recorded skill ranks, innate speed traits when no recorded tamed
    speed exists in the first source, and map-scoped exclusions.
