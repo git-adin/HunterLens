@@ -1,10 +1,10 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-12**. The packaged manifest pins the changed
-TrueshotLodge creature and ability tables and the Forever Hunter Pets 1.6.0
+Bundled snapshot: **2026-12-12**. The packaged manifest pins the
+TrueshotLodge creature and ability tables and the Forever Hunter Pets 1.7.0
 observation export. The Blind Screecher rank mismatch remains excluded by review.
-Earlier map-specific exclusions are retained and three newly reported exclusions are scoped to their recorded maps. The Vuldren Alpha exclusion is a scoped
-upstream report. Wowhead and TrueshotLodge also list tame evidence for this NPC,
+Three newly reported exclusions apply only on their recorded maps. The Vuldren
+Alpha exclusion is a scoped upstream report. Wowhead and TrueshotLodge also list tame evidence for this NPC,
 and the tooltip gives current character evidence precedence. Existing independently reviewed observations are
 retained in the override list. The manifest records the exact input hashes. Bloodsnout and Broodmother Valraxx
 are absent from both current source inputs. Petopia corroborates
