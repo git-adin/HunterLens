@@ -10,15 +10,15 @@
     },
     {
       "url": "https://github.com/Jazzman1976/Forever-Hunter-Pets",
-      "commit": "619e7a9dfd0c070603b3831af0321521aa82475c",
+      "commit": "ed9930deee57b1b595d46ce8fd688e173dcff601",
       "files": {
-        "tools/data.json": "e0a1153b68609166ef42651b970ecafdf2475427bb9455faf455f6dd06f6bd21"
+        "tools/data.json": "bf75e3e98495e0a09ec104c4d96a4a1eeede358535aa0f14770dbc8360da0950"
       }
     }
   ],
-  "checked": "2026-12-07",
+  "checked": "2026-12-12",
   "reviewedOverrides": {
-    "sha256": "842004133b0a8bc242c918f2bbb3975c19df5259b00aad65cebfa6e1f8920e61",
+    "sha256": "450481530a1172678cd5fee507c77487241f902b01f7c304fe911b03ba18b32e",
     "records": [
       {
         "npc": 250873,
