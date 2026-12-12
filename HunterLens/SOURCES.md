@@ -1,9 +1,9 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-07**. The packaged manifest pins the changed
+Bundled snapshot: **2026-12-12**. The packaged manifest pins the changed
 TrueshotLodge creature and ability tables and the Forever Hunter Pets 1.6.0
 observation export. The Blind Screecher rank mismatch remains excluded by review.
-The two scoped exclusions from the prior export are retained. The Vuldren Alpha exclusion is a scoped
+Earlier map-specific exclusions are retained and three newly reported exclusions are scoped to their recorded maps. The Vuldren Alpha exclusion is a scoped
 upstream report. Wowhead and TrueshotLodge also list tame evidence for this NPC,
 and the tooltip gives current character evidence precedence. Existing independently reviewed observations are
 retained in the override list. The manifest records the exact input hashes. Bloodsnout and Broodmother Valraxx
@@ -69,8 +69,8 @@ The snapshot is generated from two open-source Forever-specific projects:
    reports, and speeds specifically marked `speed_tamed`. A catalogue entry
    alone is not treated as a confirmed tame.
 2. [Forever Hunter Pets](https://github.com/Jazzman1976/Forever-Hunter-Pets),
-   revision `619e7a9dfd0c070603b3831af0321521aa82475c` (2026-12-07).
-   Input: `tools/data.json`, from the 1.6.0 source update. MIT license, Copyright
+   revision `ed9930deee57b1b595d46ce8fd688e173dcff601` (2026-12-07).
+   Input: `tools/data.json`, from the 1.7.0 source update. MIT license, Copyright
    (c) 2026 Elmar Höfinghoff. This supplies explicit teaching confidence,
    additional recorded skill ranks, innate speed traits when no recorded tamed
    speed exists in the first source, and map-scoped exclusions.

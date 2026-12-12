@@ -1,9 +1,9 @@
-# HunterLens 0.1.21
+# HunterLens 0.1.22
 
-Refreshes tame, skill and attack speed observations from TrueshotLodge and
-Forever Hunter Pets 1.6.0. The snapshot contains 802 creatures, including
-535 recorded tames, 472 with known skills and 446 with speed data. Blind
-Screecher's disputed Sonic Blast rank remains excluded.
+Refreshes teaching observations for 13 creatures and adds three
+map-specific tame exclusions from Forever Hunter Pets 1.7.0. The
+snapshot covers 802 creatures. The reviewed Blind Screecher rank
+exclusion remains in place.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 
