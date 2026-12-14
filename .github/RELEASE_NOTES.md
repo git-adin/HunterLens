@@ -1,9 +1,9 @@
-# HunterLens 0.1.22
+# HunterLens 0.1.23
 
-Refreshes teaching observations for 13 creatures and adds three
-map-specific tame exclusions from Forever Hunter Pets 1.7.0. The
-snapshot covers 802 creatures. The reviewed Blind Screecher rank
-exclusion remains in place.
+Refreshes TrueshotLodge data for 11 existing creatures and updates
+the catalogue to 803 entries. Adds Ravasaur Matriarch and Shimmering
+Lurker and follows the upstream catalogue removal of Enraged Panther.
+The curated skill reviews and map-specific exclusions remain included.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 

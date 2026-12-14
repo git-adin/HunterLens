@@ -1,6 +1,6 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-12**. The packaged manifest pins the
+Bundled snapshot: **2026-12-14**. The packaged manifest pins the
 TrueshotLodge creature and ability tables and the Forever Hunter Pets 1.7.0
 observation export. The Blind Screecher rank mismatch remains excluded by review.
 Three newly reported exclusions apply only on their recorded maps. The Vuldren
@@ -62,7 +62,7 @@ ported. Full review notes: `UpdateAudit-2026-11-18.md` in the development folder
 The snapshot is generated from two open-source Forever-specific projects:
 
 1. [TrueshotLodge](https://github.com/chazlander/TrueshotLodge), revision
-   `9cf79532d5f294b9b756241cc6b1e98190f82eb6` (2026-12-07).
+   `06c44ce45fbe40a6b77a0fbe8bca2c31d20f89a4` (2026-12-14).
    Inputs: `data/NPCs.lua` and `data/Abilities.lua`. MIT license, Copyright
    (c) 2026 chazlander. This supplies the broad creature catalogue, English
    ability names, skill ranks, teaching NPC associations, explicit untameability
