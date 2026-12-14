@@ -2,10 +2,10 @@
   "sources": [
     {
       "url": "https://github.com/chazlander/TrueshotLodge",
-      "commit": "9cf79532d5f294b9b756241cc6b1e98190f82eb6",
+      "commit": "06c44ce45fbe40a6b77a0fbe8bca2c31d20f89a4",
       "files": {
-        "data/NPCs.lua": "50d71face4f3196c4d4378199f6cf8b98e545d12c9c0de561be2fa51556cdd1c",
-        "data/Abilities.lua": "53b4352e66237d43b03d3c7a80c1d90bd7b545b95683417972f6d0244e582407"
+        "data/NPCs.lua": "bec36801902a9ef64817239f69d5011c0b64697c19ea512318a7ee864a6eacdd",
+        "data/Abilities.lua": "a90e6b68bf4e8453df90b7d5b291a1b19e4f8e4b93acf692a867ba45835acfe5"
       }
     },
     {
@@ -16,7 +16,7 @@
       }
     }
   ],
-  "checked": "2026-12-12",
+  "checked": "2026-12-14",
   "reviewedOverrides": {
     "sha256": "450481530a1172678cd5fee507c77487241f902b01f7c304fe911b03ba18b32e",
     "records": [
@@ -342,10 +342,10 @@
     ]
   },
   "counts": {
-    "beasts": 802,
+    "beasts": 803,
     "spells": 106,
-    "withSkills": 472,
-    "withTamedSpeed": 446,
-    "confirmedTames": 535
+    "withSkills": 473,
+    "withTamedSpeed": 452,
+    "confirmedTames": 542
   }
 }
