@@ -1,9 +1,8 @@
-# HunterLens 0.1.23
+# HunterLens 0.1.24
 
-Refreshes TrueshotLodge data for 11 existing creatures and updates
-the catalogue to 803 entries. Adds Ravasaur Matriarch and Shimmering
-Lurker and follows the upstream catalogue removal of Enraged Panther.
-The curated skill reviews and map-specific exclusions remain included.
+Updates reported skill confidence and adds one teaching record, two
+recorded attack speeds, and three map-specific tame exclusions. The
+pet catalogue and curated overrides are unchanged.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 

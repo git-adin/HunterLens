@@ -1,15 +1,14 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-14**. The packaged manifest pins the
-TrueshotLodge creature and ability tables and the Forever Hunter Pets 1.7.0
-observation export. The Blind Screecher rank mismatch remains excluded by review.
-Three newly reported exclusions apply only on their recorded maps. The Vuldren
-Alpha exclusion is a scoped upstream report. Wowhead and TrueshotLodge also list tame evidence for this NPC,
-and the tooltip gives current character evidence precedence. Existing independently reviewed observations are
-retained in the override list. The manifest records the exact input hashes. Bloodsnout and Broodmother Valraxx
-are absent from both current source inputs. Petopia corroborates
-[the Valraxx removal](https://forums.wow-petopia.com/viewtopic.php?t=27397&start=40).
-The archived Wowhead ID list is retained as historical evidence.
+Bundled snapshot: **2026-12-18**. Forever Hunter Pets 1.8.0 updates
+reported teaching confidence, adds Bite Rank 3 for Greater Tarantula
+(NPC 271898), and supplies recorded 2.4-second attack speeds for Ursius
+and Rustleaf Fox. Three new non-tame reports are scoped to their maps:
+NPCs 4196 and 5766 on map 1413, and NPC 248463 on map 1429.
+
+The catalogue and spell tables are unchanged. Reviewed overrides, including
+the Blind Screecher rank exception, still apply. Current character evidence
+takes precedence over scoped tame reports.
 
 All 29 pages of Wowhead's live JavaScript Hunter Pets tool were read, giving
 685 distinct NPC IDs; all 685 already exist in this addon's broader catalogue.
@@ -62,15 +61,15 @@ ported. Full review notes: `UpdateAudit-2026-11-18.md` in the development folder
 The snapshot is generated from two open-source Forever-specific projects:
 
 1. [TrueshotLodge](https://github.com/chazlander/TrueshotLodge), revision
-   `06c44ce45fbe40a6b77a0fbe8bca2c31d20f89a4` (2026-12-14).
+   `11d2c5f63d69ad0bc8c9efd2773c98978564fcf2`.
    Inputs: `data/NPCs.lua` and `data/Abilities.lua`. MIT license, Copyright
    (c) 2026 chazlander. This supplies the broad creature catalogue, English
    ability names, skill ranks, teaching NPC associations, explicit untameability
    reports, and speeds specifically marked `speed_tamed`. A catalogue entry
    alone is not treated as a confirmed tame.
 2. [Forever Hunter Pets](https://github.com/Jazzman1976/Forever-Hunter-Pets),
-   revision `ed9930deee57b1b595d46ce8fd688e173dcff601` (2026-12-07).
-   Input: `tools/data.json`, from the 1.7.0 source update. MIT license, Copyright
+   revision `a4dde4c7cf254d0c7c41a806ae2ef5282137d5d2` (2026-12-18).
+   Input: `tools/data.json`, from the 1.8.0 source update. MIT license, Copyright
    (c) 2026 Elmar Höfinghoff. This supplies explicit teaching confidence,
    additional recorded skill ranks, innate speed traits when no recorded tamed
    speed exists in the first source, and map-scoped exclusions.

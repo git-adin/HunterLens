@@ -2,21 +2,21 @@
   "sources": [
     {
       "url": "https://github.com/chazlander/TrueshotLodge",
-      "commit": "06c44ce45fbe40a6b77a0fbe8bca2c31d20f89a4",
+      "commit": "11d2c5f63d69ad0bc8c9efd2773c98978564fcf2",
       "files": {
-        "data/NPCs.lua": "bec36801902a9ef64817239f69d5011c0b64697c19ea512318a7ee864a6eacdd",
-        "data/Abilities.lua": "a90e6b68bf4e8453df90b7d5b291a1b19e4f8e4b93acf692a867ba45835acfe5"
+        "data/NPCs.lua": "71d329d3fe7707a0cee67bc992db738680b2f4bbe8ac67a77e5b3859a1161e7c",
+        "data/Abilities.lua": "ff9aac3667b64fe68bd99417bfbca298d933daa349f81981cbeb49e456ea953f"
       }
     },
     {
       "url": "https://github.com/Jazzman1976/Forever-Hunter-Pets",
-      "commit": "ed9930deee57b1b595d46ce8fd688e173dcff601",
+      "commit": "a4dde4c7cf254d0c7c41a806ae2ef5282137d5d2",
       "files": {
-        "tools/data.json": "bf75e3e98495e0a09ec104c4d96a4a1eeede358535aa0f14770dbc8360da0950"
+        "tools/data.json": "a741fafa755b9d8e797c093a383648edef85d2866ea499f9d6b6da1097b89a92"
       }
     }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-18",
   "reviewedOverrides": {
     "sha256": "450481530a1172678cd5fee507c77487241f902b01f7c304fe911b03ba18b32e",
     "records": [
@@ -344,8 +344,8 @@
   "counts": {
     "beasts": 803,
     "spells": 106,
-    "withSkills": 473,
-    "withTamedSpeed": 452,
+    "withSkills": 474,
+    "withTamedSpeed": 454,
     "confirmedTames": 542
   }
 }
