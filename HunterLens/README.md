@@ -1,4 +1,4 @@
-# HunterLens 0.1.23
+# HunterLens 0.1.24
 
 0.1.16 restores the original separate-row alignment from 0.1.11: each skill
 is right-aligned using the game's native tooltip columns, with Teaches shown
