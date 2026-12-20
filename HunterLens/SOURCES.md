@@ -1,14 +1,10 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-18**. Forever Hunter Pets 1.8.0 updates
-reported teaching confidence, adds Bite Rank 3 for Greater Tarantula
-(NPC 271898), and supplies recorded 2.4-second attack speeds for Ursius
-and Rustleaf Fox. Three new non-tame reports are scoped to their maps:
-NPCs 4196 and 5766 on map 1413, and NPC 248463 on map 1429.
-
-The catalogue and spell tables are unchanged. Reviewed overrides, including
-the Blind Screecher rank exception, still apply. Current character evidence
-takes precedence over scoped tame reports.
+Bundled snapshot: **2026-12-20**. The updated Forever Hunter Pets export
+contains three new map-specific tame reports: NPC 199 on map 1429, NPC 2349
+on map 1421, and NPC 2957 on map 1456. The creature catalogue, spells,
+teaching records, and attack speeds match the December 18 snapshot.
+Reviewed overrides still apply, and character evidence takes precedence.
 
 All 29 pages of Wowhead's live JavaScript Hunter Pets tool were read, giving
 685 distinct NPC IDs; all 685 already exist in this addon's broader catalogue.
@@ -68,8 +64,8 @@ The snapshot is generated from two open-source Forever-specific projects:
    reports, and speeds specifically marked `speed_tamed`. A catalogue entry
    alone is not treated as a confirmed tame.
 2. [Forever Hunter Pets](https://github.com/Jazzman1976/Forever-Hunter-Pets),
-   revision `a4dde4c7cf254d0c7c41a806ae2ef5282137d5d2` (2026-12-18).
-   Input: `tools/data.json`, from the 1.8.0 source update. MIT license, Copyright
+   revision `b4bf39e7920b8ac3261b71308c5c7980abb705f3` (2026-12-20).
+   Input: `tools/data.json`, from the December 20 observation export. MIT license, Copyright
    (c) 2026 Elmar Höfinghoff. This supplies explicit teaching confidence,
    additional recorded skill ranks, innate speed traits when no recorded tamed
    speed exists in the first source, and map-scoped exclusions.

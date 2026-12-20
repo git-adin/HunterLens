@@ -1,8 +1,7 @@
-# HunterLens 0.1.24
+# HunterLens 0.1.25
 
-Updates reported skill confidence and adds one teaching record, two
-recorded attack speeds, and three map-specific tame exclusions. The
-pet catalogue and curated overrides are unchanged.
+Adds three map-specific reports of creatures that could not be tamed.
+The catalogue, skill ranks, attack speeds, and curated overrides are unchanged.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 
