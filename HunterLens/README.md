@@ -1,4 +1,7 @@
-# HunterLens 0.1.25
+# HunterLens 0.1.26
+
+0.1.26 refreshes Forever tame records, attack speeds and teaching confidence.
+Vuldren Alpha's old map exclusion is cleared after a confirmed tame.
 
 0.1.16 restores the original separate-row alignment from 0.1.11: each skill
 is right-aligned using the game's native tooltip columns, with Teaches shown
