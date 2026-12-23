@@ -1,10 +1,12 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-20**. The updated Forever Hunter Pets export
-contains three new map-specific tame reports: NPC 199 on map 1429, NPC 2349
-on map 1421, and NPC 2957 on map 1456. The creature catalogue, spells,
-teaching records, and attack speeds match the December 18 snapshot.
-Reviewed overrides still apply, and character evidence takes precedence.
+Bundled snapshot: **2026-12-23**. TrueshotLodge moved three sighting-only
+entries (257753, 259944, 267158) out of its tameable catalogue. The Forever
+Hunter Pets export adds four map-specific exclusions and three mount
+exclusions since December 20. It removes Vuldren Alpha's map 2521 exclusion
+after a confirmed tame. The build also updates recorded attack speeds and
+teaching confidence. Reviewed overrides still apply, and character evidence
+takes precedence.
 
 All 29 pages of Wowhead's live JavaScript Hunter Pets tool were read, giving
 685 distinct NPC IDs; all 685 already exist in this addon's broader catalogue.
@@ -57,15 +59,15 @@ ported. Full review notes: `UpdateAudit-2026-11-18.md` in the development folder
 The snapshot is generated from two open-source Forever-specific projects:
 
 1. [TrueshotLodge](https://github.com/chazlander/TrueshotLodge), revision
-   `11d2c5f63d69ad0bc8c9efd2773c98978564fcf2`.
+   `156b2c9ad4de0460650f011d60e94ed8bd5ab838`.
    Inputs: `data/NPCs.lua` and `data/Abilities.lua`. MIT license, Copyright
    (c) 2026 chazlander. This supplies the broad creature catalogue, English
    ability names, skill ranks, teaching NPC associations, explicit untameability
    reports, and speeds specifically marked `speed_tamed`. A catalogue entry
    alone is not treated as a confirmed tame.
 2. [Forever Hunter Pets](https://github.com/Jazzman1976/Forever-Hunter-Pets),
-   revision `b4bf39e7920b8ac3261b71308c5c7980abb705f3` (2026-12-20).
-   Input: `tools/data.json`, from the December 20 observation export. MIT license, Copyright
+   revision `fda1071b54df36c9c8c704ab7b6bd61ca883e416`.
+   Input: `tools/data.json`, from the December 22 observation export. MIT license, Copyright
    (c) 2026 Elmar Höfinghoff. This supplies explicit teaching confidence,
    additional recorded skill ranks, innate speed traits when no recorded tamed
    speed exists in the first source, and map-scoped exclusions.

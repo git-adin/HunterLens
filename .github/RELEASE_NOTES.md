@@ -1,7 +1,9 @@
-# HunterLens 0.1.25
+# HunterLens 0.1.26
 
-Adds three map-specific reports of creatures that could not be tamed.
-The catalogue, skill ranks, attack speeds, and curated overrides are unchanged.
+Refreshes recorded tameability, attack speeds, and pet skill evidence from
+TrueshotLodge and Forever Hunter Pets. Clears the old Vuldren Alpha exclusion
+after a confirmed tame and adds four map-specific reports and three mount
+exclusions.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 
