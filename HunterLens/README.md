@@ -1,4 +1,7 @@
-# HunterLens 0.1.26
+# HunterLens 0.1.27
+
+0.1.27 adds pet skill observations and a reported attack speed for the
+Kurzen War Panther, plus updates to tameability exclusions.
 
 0.1.26 refreshes Forever tame records, attack speeds and teaching confidence.
 Vuldren Alpha's old map exclusion is cleared after a confirmed tame.

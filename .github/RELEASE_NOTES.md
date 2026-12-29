@@ -1,9 +1,8 @@
-# HunterLens 0.1.26
+# HunterLens 0.1.27
 
-Refreshes recorded tameability, attack speeds, and pet skill evidence from
-TrueshotLodge and Forever Hunter Pets. Clears the old Vuldren Alpha exclusion
-after a confirmed tame and adds four map-specific reports and three mount
-exclusions.
+Adds skill observations for the Drywallow Snapper, Marsh Crocolisk and
+Elder Crocolisk. Adds a reported 1.3-second attack speed for the Kurzen War
+Panther and updates teaching confidence and tameability exclusions.
 
 Compact beast tooltips for World of Warcraft: Forever 1.60.1 (Interface 16001).
 
