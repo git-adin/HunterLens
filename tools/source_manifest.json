@@ -10,13 +10,13 @@
     },
     {
       "url": "https://github.com/Jazzman1976/Forever-Hunter-Pets",
-      "commit": "fda1071b54df36c9c8c704ab7b6bd61ca883e416",
+      "commit": "39a34f8f649823be6b3e218e04dd596ceacceed3",
       "files": {
-        "tools/data.json": "77625a9238b6f8296da9ef0699a182e1ecb6b2dfc4af58a5085d068fe7f54230"
+        "tools/data.json": "14935dcea182f011da0456187fbb37a038dce8183b474849e1b173cfc3a7d042"
       }
     }
   ],
-  "checked": "2026-12-23",
+  "checked": "2026-12-29",
   "reviewedOverrides": {
     "sha256": "450481530a1172678cd5fee507c77487241f902b01f7c304fe911b03ba18b32e",
     "records": [
@@ -344,8 +344,8 @@
   "counts": {
     "beasts": 800,
     "spells": 106,
-    "withSkills": 475,
-    "withTamedSpeed": 462,
+    "withSkills": 477,
+    "withTamedSpeed": 463,
     "confirmedTames": 543
   }
 }

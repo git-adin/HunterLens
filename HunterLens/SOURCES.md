@@ -1,6 +1,10 @@
 # Data provenance
 
-Bundled snapshot: **2026-12-23**. TrueshotLodge moved three sighting-only
+Bundled snapshot: **2026-12-29**. The latest Forever Hunter Pets export adds
+teaching observations for NPCs 4343, 260796 and 260797, a reported 1.3-second
+speed for NPC 977, and new tameability evidence for NPCs 1765, 8996 and 14865.
+
+On December 23, TrueshotLodge moved three sighting-only
 entries (257753, 259944, 267158) out of its tameable catalogue. The Forever
 Hunter Pets export adds four map-specific exclusions and three mount
 exclusions since December 20. It removes Vuldren Alpha's map 2521 exclusion
@@ -66,8 +70,8 @@ The snapshot is generated from two open-source Forever-specific projects:
    reports, and speeds specifically marked `speed_tamed`. A catalogue entry
    alone is not treated as a confirmed tame.
 2. [Forever Hunter Pets](https://github.com/Jazzman1976/Forever-Hunter-Pets),
-   revision `fda1071b54df36c9c8c704ab7b6bd61ca883e416`.
-   Input: `tools/data.json`, from the December 22 observation export. MIT license, Copyright
+   revision `39a34f8f649823be6b3e218e04dd596ceacceed3`.
+   Input: `tools/data.json`, reviewed December 29. MIT license, Copyright
    (c) 2026 Elmar Höfinghoff. This supplies explicit teaching confidence,
    additional recorded skill ranks, innate speed traits when no recorded tamed
    speed exists in the first source, and map-scoped exclusions.
